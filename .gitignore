@@ -1,0 +1,5 @@
+backend/vendor/
+backend/.env
+backend/database/database.sqlite
+flutter_app/build/
+flutter_app/.dart_tool/
